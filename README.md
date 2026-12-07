@@ -92,9 +92,7 @@ The script also compares the model's probabilities with the lender's internal al
 
 ## Authors
 
-- Daniel Galizia
-- Martina Leporati
-- Chiara Paoloni
-- Matheus Soares Campos
+| <img src="https://github.com/DanG1998.png" width="80"><br>**Daniel Galizia**<br>[@DanG1998](https://github.com/DanG1998) | <img src="https://github.com/martina371.png" width="80"><br>**Martina Leporati**<br>[@martina371](https://github.com/martina371) | <img src="https://github.com/paolonichiara.png" width="80"><br>**Chiara Paoloni**<br>[@paolonichiara](https://github.com/paolonichiara) | <img src="https://github.com/mathxxs.png" width="80"><br>**Matheus Soares Campos**<br>[@mathxxs](https://github.com/mathxxs) |
+|:---:|:---:|:---:|:---:|
 
-Università Politecnica delle Marche, March 2026
+*Master's in Data Science for Economics and Business – Università Politecnica delle Marche, 2026*
